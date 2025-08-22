@@ -1,0 +1,4 @@
+customtkinter
+aiortc
+PyAudio
+opuslib
